@@ -1,0 +1,14 @@
+name: qrcode
+version: 1.0.0
+description: "QR codes: :qr[https://example.com] in text and ```qr blocks for longer text (qrcode-generator 2.0.4, works offline and in PDFs)"
+inlines:
+  qr:
+    css: &css |
+      .qr{display:inline-block;width:160px;max-width:100%;vertical-align:middle;break-inside:avoid}.qr svg{display:block;width:100%;height:auto}
+      .qr .orna-title{font-weight:700;text-align:center;margin-bottom:.4em}.qr-bad{color:#b91c1c}
+    js: [qrcode.js, init.js]
+fences:
+  qr:
+    options: [title]
+    css: *css
+    js: [qrcode.js, init.js]
